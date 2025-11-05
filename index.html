@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>ApuntesU - Inicio</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="css/estilos.css">
+</head>
+<body class="bg-light">
+
+  <nav class="navbar navbar-light bg-white shadow-sm">
+    <div class="container">
+      <a class="navbar-brand brand" href="index.html">ApuntesU</a>
+      <div>
+        <a href="perfil.html" id="userBtn" class="btn btn-outline-secondary btn-sm">Mi perfil</a>
+        <a href="subir.html" class="btn btn-primary btn-sm">Subir apunte</a>
+        <button id="logoutBtn" class="btn btn-outline-danger btn-sm ms-1">Salir</button>
+      </div>
+    </div>
+  </nav>
+
+  <div class="container my-4">
+    
+    <div class="row mb-3 justify-content-center">
+      <div class="col-md-8">
+        <input id="buscador" type="text" class="form-control form-control-lg" placeholder="Buscar en mis apuntes por título, materia o tema...">
+      </div>
+    </div>
+
+    <div id="alerta" class="alert alert-success w-50 mx-auto d-none" role="alert"></div>
+
+    <div id="listaApuntes" class="row">
+      </div>
+  </div>
+
+  <footer class="text-center py-3 mt-4">
+    <small>ApuntesU</small>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js"></script>
+  <script> initHome(); </script>
+</body>
+</html>

@@ -1,0 +1,239 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap');
+
+:root {
+  /* Paleta de colores pastel y vibrantes */
+  --color-primary-pastel: #B0C4DE; /* Azul acero claro */
+  --color-secondary-pastel: #FFDAB9; /* Melocotón claro */
+  --color-accent-pastel: #A2D9CE; /* Turquesa claro */
+  --color-background-pastel: #F0F8FF; /* AliceBlue, un celeste muy suave */
+
+  --bs-primary: #87CEEB; /* Azul Cielo para botones principales */
+  --bs-primary-rgb: 135, 206, 235;
+  --bs-success: #98FB98; /* Verde menta para éxito */
+  --bs-danger: #FFB6C1; /* Rosa claro para peligro */
+
+  --bs-font-sans-serif: "Poppins", system-ui, -apple-system, "Segoe UI", Roboto, Arial;
+}
+
+body {
+  font-family: var(--bs-font-sans-serif);
+  background-color: var(--color-background-pastel);
+  color: #333; /* Texto oscuro para contraste */
+}
+
+/* --- Brand / Nav --- */
+.brand { /* Navbar brand */
+  font-weight: 700;
+  color: var(--bs-primary); /* Azul cielo para la marca */
+  font-size: 1.5rem;
+}
+
+.brand-logo { /* Login brand */
+  font-weight: 700;
+  color: var(--bs-primary); /* Azul cielo para la marca del login */
+  font-size: 2.5rem;
+}
+
+.navbar {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05); /* Borde sutil */
+  background-color: #fff !important; /* Navbar sigue blanco para contraste */
+  box-shadow: 0 2px 4px rgba(0,0,0,0.04); /* Sombra más ligera */
+}
+
+/* --- Forms --- */
+.form-control {
+  border-radius: 8px;
+  border: 1px solid #e0e0e0;
+  padding: 0.75rem 1rem;
+  background-color: #ffffff;
+}
+.form-control:focus {
+  border-color: var(--bs-primary);
+  background-color: #fff;
+  box-shadow: 0 0 0 0.1rem rgba(var(--bs-primary-rgb), 0.25); /* Sombra de foco pastel */
+}
+
+#login-card {
+  border: none; /* Quitamos el borde para un look más limpio */
+  border-radius: 12px;
+  background-color: #fff; /* La tarjeta de login sigue blanca */
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08); /* Sombra más pronunciada para que destaque */
+}
+
+/* --- Buttons --- */
+.btn {
+  border-radius: 8px;
+  font-weight: 600;
+  padding: 0.7rem 1.2rem;
+  transition: all 0.2s ease-in-out;
+}
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+  color: #fff; /* Texto blanco en botones primarios */
+}
+.btn-primary:hover {
+  background-color: #6495ED; /* Azul Maíz más oscuro */
+  border-color: #6495ED;
+  box-shadow: 0 4px 8px rgba(var(--bs-primary-rgb), 0.2);
+}
+
+.btn-success {
+    background-color: var(--bs-success);
+    border-color: var(--bs-success);
+    color: #333; /* Texto oscuro para contraste en verde claro */
+}
+.btn-success:hover {
+    background-color: #7CFC00; /* Verde más brillante */
+    border-color: #7CFC00;
+}
+
+.btn-danger {
+    background-color: var(--bs-danger);
+    border-color: var(--bs-danger);
+    color: #333; /* Texto oscuro en rosa claro */
+}
+.btn-danger:hover {
+    background-color: #FF69B4; /* Rosa más vibrante */
+    border-color: #FF69B4;
+}
+
+.btn-outline-secondary {
+    border-color: #ccc;
+    color: #666;
+}
+.btn-outline-secondary:hover {
+    background-color: #f0f0f0;
+    border-color: #b0b0b0;
+    color: #333;
+}
+
+
+.btn-sm {
+   padding: 0.35rem 0.8rem;
+}
+/* Botones de acción como íconos */
+.btn-action {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  padding: 0.25rem 0.5rem;
+  color: #666; /* Color más suave */
+  transition: color 0.2s ease;
+}
+.btn-action:hover {
+  color: var(--bs-primary); /* Al hacer hover, toma el color primario */
+}
+
+/* --- Card Apunte (Estilo Post) --- */
+.card-apunte {
+  border: none;
+  border-radius: 12px; /* Un poco más redondeado para un look más suave */
+  background-color: #fff; /* El post sigue blanco */
+  margin-bottom: 20px; /* Espacio entre posts */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05); /* Sombra ligera para cada post */
+}
+.card-apunte:last-child {
+  margin-bottom: 0;
+}
+
+
+/* Encabezado del Post (Avatar + Nombre) */
+.post-header {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 12px;
+  padding: 15px 15px 0 15px; /* Padding para que el avatar no esté pegado */
+}
+.post-avatar {
+  width: 40px;
+  height: 40px;
+  border-radius: 50%;
+  background-color: var(--color-primary-pastel); /* Color pastel para el avatar de fondo */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 600;
+  color: #fff; /* Texto blanco en el avatar pastel */
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+}
+.post-user {
+  font-weight: 600;
+  font-size: 0.95rem;
+  color: #444;
+}
+
+/* Cuerpo del Post */
+.post-body {
+    padding: 0 15px 15px 15px; /* Padding uniforme */
+}
+.post-body .card-title {
+  font-size: 1.2rem;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #222;
+}
+.post-body .text-muted {
+  font-size: 0.9rem;
+  color: #777 !important;
+}
+
+/* Imagen de vista previa */
+.card-img-preview {
+  width: 100%;
+  height: auto;
+  max-height: 450px; /* Un poco más de altura */
+  object-fit: cover;
+  border-radius: 10px; /* Bordes redondeados */
+  border: 1px solid #f0f0f0;
+  margin: 10px 0;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+
+/* Acciones del Post (Likes, Comments) */
+.post-actions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+  margin-top: 12px;
+  border-top: 1px solid #f0f0f0; /* Separador sutil */
+  padding: 12px 15px 15px 15px;
+}
+.post-actions .likes {
+  font-size: 0.9rem;
+  color: #666;
+  font-weight: 500;
+}
+.post-actions .btn-link {
+  text-decoration: none;
+  color: var(--bs-primary);
+  font-weight: 500;
+  font-size: 0.9rem;
+}
+
+/* Badges (Materias) */
+.badge {
+  font-size: 0.8rem;
+  font-weight: 500;
+  padding: 0.45em 0.7em;
+  border-radius: 6px;
+  background-color: var(--color-secondary-pastel); /* Melocotón claro para badges */
+  color: #666;
+}
+
+/* --- Detalle --- */
+#detalleCard {
+  background-color: #fff;
+  border-radius: 12px;
+  box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+  max-width: 700px !important; 
+}
+#dArchivoPreview img {
+  border-radius: 12px;
+  border: 1px solid #f0f0f0;
+}
+
+.list-group-item {
+    border-color: #eee; /* Bordes más suaves para comentarios */
+}
